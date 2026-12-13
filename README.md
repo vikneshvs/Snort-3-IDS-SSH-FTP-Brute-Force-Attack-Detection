@@ -1,6 +1,6 @@
 # Snort 3 IDS: SSH & FTP Brute-Force Detection
 
-![Project](assets/architecture.svg)
+![Project](/architecture.png)
 
 A hands-on network security project implementing **Snort 3** on **Ubuntu Server 24.04 LTS** to monitor SSH and FTP service traffic and generate alerts for repeated connection attempts associated with brute-force activity.
 
@@ -34,11 +34,11 @@ Hardware baseline described in the report: Intel Core i5, 8 GB RAM, 50 GB storag
 
 ## Architecture
 
-![Snort IDS architecture](assets/architecture.svg)
+![Snort IDS architecture](/architecture.png)
 
 ## Detection workflow
 
-![Detection workflow](assets/detection-workflow.svg)
+![Detection workflow](./detection-workflow.png)
 
 1. A client initiates repeated connections to the lab SSH or FTP service.
 2. Snort monitors the selected network interface.
