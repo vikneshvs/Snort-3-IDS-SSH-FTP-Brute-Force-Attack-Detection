@@ -125,7 +125,51 @@ Snort 3 installation, Linux service configuration, custom IDS rule writing, pack
 
 ## References
 
-See [resources/references.md](resources/references.md).
+
+# Project References
+
+## 1. Snort IDS
+- Snort 3 Official Documentation:
+  https://docs.snort.org/
+- Snort 3 Installation Guide:
+  https://docs.snort.org/start/installation
+- Snort 3 Rule Writing Guide:
+  https://docs.snort.org/rules/
+- Snort Detection Filter:
+  https://docs.snort.org/rules/options/post/detection_filter
+- Snort Official Downloads:
+  https://www.snort.org/downloads
+
+## 2. SSH Configuration
+- Ubuntu OpenSSH Server Documentation:
+  https://ubuntu.com/server/docs/service-openssh/
+- OpenSSH Manual:
+  https://man.openbsd.org/sshd_config
+
+## 3. FTP Configuration
+- Ubuntu FTP Server Documentation:
+  https://ubuntu.com/server/docs/service-ftp/
+- vsftpd Configuration Manual:
+  https://manpages.ubuntu.com/manpages/noble/man5/vsftpd.conf.5.html
+
+## 4. Brute-Force Attack Research
+- MITRE ATT&CK - Brute Force (T1110):
+  https://attack.mitre.org/techniques/T1110/
+- MITRE ATT&CK - Password Guessing (T1110.001):
+  https://attack.mitre.org/techniques/T1110/001/
+
+## 5. Testing Tools
+- THC Hydra Official GitHub Repository:
+  https://github.com/vanhauser-thc/thc-hydra
+
+## 6. Operating System
+- Ubuntu Server Documentation:
+  https://ubuntu.com/server/docs
+
+---
+These references were consulted for understanding Snort IDS,
+custom detection rules, SSH and FTP configuration,
+brute-force attack techniques, and authorized lab testing.
 
 ## Author
 
